@@ -1,0 +1,32 @@
+nome_cientifico,nome_popular,cor_dominante,padrao,tamanho_cm,habitat,cluster,raridade_cor,raridade_habitat
+Brephidium exilis,Borboleta-anã-azul,Azul,Cores sólidas,1.5,Desertos e áreas secas,1,0.967741935483871,0.967741935483871
+Zizula hylax,Azulzinha-oriental,Azul claro,Simples,2.0,Pradarias tropicais,1,0.967741935483871,0.967741935483871
+Leptotes pirithous,Azulzinho-comum,Azul acinzentado,Manchas finas,2.5,Áreas abertas,1,0.967741935483871,0.967741935483871
+Cupido minimus,Azul-anão,Azul prateado,Simples,2.8,Campos europeus,1,0.967741935483871,0.967741935483871
+Euchloe ausonia,Aurora-das-paredes,Branco,Manchas verdes,3.0,Regiões rochosas,1,0.9032258064516129,0.967741935483871
+Pieris rapae,Branca-da-couve,Branco,Liso,4.0,Áreas agrícolas,1,0.9032258064516129,0.967741935483871
+Vanessa cardui,Borboleta-das-damas,Laranja,Manchas pretas,5.0,Ambientes variados,1,0.9032258064516129,0.967741935483871
+Danaus chrysippus,Monarca-africana,Laranja,Padrão contrastante,6.0,Savanas,1,0.9032258064516129,0.967741935483871
+Heliconius erato,Helicônio-vermelho,Vermelho,Listas pretas,6.5,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Morpho helenor,Morpho-azul,Azul metálico,Liso,7.0,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Agraulis vanillae,Julia,Laranja intenso,Manchas pretas,7.5,Regiões tropicais,1,0.967741935483871,0.935483870967742
+Junonia evarete,Olho-de-pavão,Laranja,Olhos falsos,8.0,Campos e jardins,1,0.9032258064516129,0.967741935483871
+Papilio polyxenes,Cauda-de-andorinha-preta,Preto,Manchas amarelas,8.5,Pradarias,2,0.935483870967742,0.967741935483871
+Papilio machaon,Cauda-de-andorinha-amarela,Amarelo,Listas pretas,9.0,Regiões temperadas,2,0.967741935483871,0.967741935483871
+Idea leuconoe,Borboleta-arroz,Branco,Listas pretas,10.0,Florestas úmidas,2,0.9032258064516129,0.967741935483871
+Caligo memnon,Borboleta-coruja,Marrom,Olhos grandes,11.0,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Parthenos sylvia,Clipper,Azul e preto,Padrão geométrico,12.0,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Charaxes jasius,Imperador,Marrom escuro,Bordas irregulares,13.0,Regiões mediterrâneas,2,0.967741935483871,0.967741935483871
+Hypolimnas bolina,Grande-eggfly,Preto,Manchas iridescentes,13.5,Regiões tropicais,2,0.935483870967742,0.935483870967742
+Papilio troilus,Cauda-de-andorinha-verde,Preto esverdeado,Manchas claras,14.0,Florestas,2,0.967741935483871,0.967741935483871
+Papilio cresphontes,Gigante-cauda-de-andorinha,Amarelo e preto,Padrão contrastante,15.0,Américas,2,0.967741935483871,0.967741935483871
+Morpho menelaus,Morpho-imperial,Azul brilhante,Liso,16.0,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Ornithoptera priamus,Pássaro-do-paraíso,Verde metálico,Padrão vívido,17.0,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Ornithoptera croesus,Pássaro-do-paraíso-dourado,Dourado,Listas pretas,18.0,Ilhas tropicais,0,0.967741935483871,0.967741935483871
+Troides aeacus,Asa-dourada,Amarelo intenso,Contraste preto,18.5,Florestas asiáticas,0,0.967741935483871,0.935483870967742
+Papilio antimachus,Cauda-de-andorinha-africana,Laranja claro,Manchas suaves,19.0,Florestas africanas,0,0.967741935483871,0.967741935483871
+Ornithoptera goliath,Pássaro-do-paraíso-golias,Verde e preto,Padrão forte,20.0,Florestas tropicais,2,0.967741935483871,0.7419354838709677
+Attacus atlas,Mariposa-atlas,Marrom avermelhado,Desenho complexo,22.0,Florestas asiáticas,0,0.967741935483871,0.935483870967742
+Coscinocera hercules,Mariposa-hércules,Marrom claro,Padrão ondulado,25.0,Florestas australianas,0,0.967741935483871,0.967741935483871
+Thysania agrippina,Mariposa-bruxa-branca,Cinza claro,Padrão marmorizado,28.0,Florestas tropicais,0,0.967741935483871,0.7419354838709677
+Argema mittrei,Mariposa-cometa,Madrepérola,Caudas longas,30.0,Florestas de Madagascar,0,0.967741935483871,0.967741935483871
